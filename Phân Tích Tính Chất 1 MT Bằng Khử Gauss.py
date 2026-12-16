@@ -3,7 +3,7 @@ from tkinter import messagebox
 
 danh_sach_o_nhap = []
 
-PHẦN 1: THUẬT TOÁN KHỬ GAUSS VÀ ĐƯA RA NHỮNG TÍNH CHẤT
+#PHẦN 1: THUẬT TOÁN KHỬ GAUSS VÀ ĐƯA RA NHỮNG TÍNH CHẤT
 
 def khu_gauss(mt_goc):
     so_hang = len(mt_goc)
