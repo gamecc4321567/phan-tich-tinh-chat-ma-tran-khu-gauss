@@ -101,7 +101,6 @@ def phan_tich_ma_tran():
         messagebox.showwarning("Nhắc nhở", "Hãy tạo ma trận trước!")
         return
 
-    # 1. Gom dữ liệu từ các ô Entry
     mt_goc = []
     try:
         for hang_o in danh_sach_o_nhap:
@@ -113,12 +112,10 @@ def phan_tich_ma_tran():
         messagebox.showerror("Lỗi dữ liệu", "Tất cả phần tử trong ma trận phải là số!")
         return
 
-    # 2. Gọi hàm khu_gauss
     mt_bac_thang, rank, vecto_co_so, dinh_thuc = khu_gauss(mt_goc)
     so_cot = len(mt_goc[0])
     so_chieu_nghiem = so_cot - rank
 
-    # 3. In kết quả lên khung Text
     khung_ket_qua.config(state="normal")
     khung_ket_qua.delete("1.0", tk.END)
 
