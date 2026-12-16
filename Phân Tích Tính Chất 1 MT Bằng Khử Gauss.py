@@ -3,7 +3,7 @@ from tkinter import messagebox
 
 danh_sach_o_nhap = []
 
-#Phần1:Thuật Toán Khử Gauss Và Đưa Ra Những Tính Chất
+PHẦN 1: THUẬT TOÁN KHỬ GAUSS VÀ ĐƯA RA NHỮNG TÍNH CHẤT
 
 def khu_gauss(mt_goc):
     so_hang = len(mt_goc)
@@ -158,7 +158,7 @@ def phan_tich_ma_tran():
 
     khung_ket_qua.config(state="disabled")
 
-# PHẦN 3: Thiết Kế Giao Diện Tkinter
+# PHẦN 3: THIẾT KẾ GIAO DIỆN VỚI TKINTER
 
 cua_so = tk.Tk()
 cua_so.title("Phân tích Ma trận - Khử Gauss")
